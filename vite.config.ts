@@ -9,7 +9,7 @@ export default defineConfig(({ mode }) => ({
     host: "::",
     port: 8080,
   },
-    base: '/project/trackpoint/trackpoint/dist',
+    base: '/project/trackpoint/',
 
   plugins: [react(), mode === "development" && componentTagger()].filter(Boolean),
   resolve: {

@@ -31,7 +31,7 @@ const App = () => (
       <TooltipProvider>
         <Toaster />
         <Sonner />
-        <BrowserRouter basename="/project/trackpoint/trackpoint/dist">
+        <BrowserRouter basename="/project/trackpoint/">
         <Routes>
           <Route path="/" element={<Navigate to="/dashboard" replace />} />
           <Route 
