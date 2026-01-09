@@ -53,9 +53,9 @@ export const NotificationBell = () => {
       const socket = getSocket();
       socket.on('notification:new', (notif: Notification) => {
         setNotifications((prev) => [notif, ...prev].slice(0, 50));
-        toast.info(notif.title, {
-          description: notif.message,
-        });
+        // toast.info(notif.title, {
+        //   description: notif.message,
+        // });
       });
 
       return () => {
